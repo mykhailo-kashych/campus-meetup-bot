@@ -4,4 +4,5 @@ A Telegram bot that helps students organize meetings at university.
 
 ## How to run
 
-Coming soon.
+1. Clone the repo
+2. Run: python3 hello.py

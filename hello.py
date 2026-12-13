@@ -1,2 +1,3 @@
 hello = "Hello word!"
-print(hello)
+
+print (Learning git diff)
